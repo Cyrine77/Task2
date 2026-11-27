@@ -1,0 +1,65 @@
+body {
+    background-color: rgb(234, 195, 221);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+h3 {
+    color: palevioletred;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 5px;
+    margin: 10px 0px;
+    gap: 5px;
+    border: 2px dashed rgb(17, 20, 13);
+}
+
+.in1 {
+    border-radius: 20px;
+}
+
+.btn[type="submit"] {
+    transition: transform 0.3s ease;
+    border: 2px dashed rgb(243, 153, 153);
+    border-radius: 20px;
+    margin-bottom: 6px;
+}
+
+.btn[type="submit"]:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.form1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.form2 {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.check:checked~.form1 {
+    display: none;
+}
+
+.check:checked~.form2 {
+    display: flex;
+}
+
+.switch {
+    cursor: pointer;
+}
